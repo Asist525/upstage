@@ -1,0 +1,18 @@
+{
+  "branches": [
+    {
+      "name": "London",
+      "timezone": "Europe/London",
+      "rules": [
+        {
+          "id": "london-lunch",
+          "type": "lunch",
+          "title": "점심시간",
+          "start": "13:00",
+          "end": "14:00",
+          "description": "점심시간에는 통화/회의 요청을 피합니다."
+        }
+      ]
+    }
+  ]
+}
